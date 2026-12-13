@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 2 problems · 0 labs · 0 math · 1 intuition
+**4** solved · 3 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Linear Regression Using Gradient Descent](https://www.deep-ml.com/problems/15) | easy | 2026-12-13 | [solution](problems/0015-linear-regression-using-gradient-descent) |
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-12-13 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
+| [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-12-13 | [solution](problems/0313-numerical-gradient-checking) |
 
 ## Intuition
 
