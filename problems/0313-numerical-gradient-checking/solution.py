@@ -25,7 +25,7 @@ def numerical_gradient_check(f, x, analytical_grad, epsilon=1e-7):
         numerical_grad[i] = (f(x_plus) - f(x_minus)) / (2 * epsilon)
 
     diff = np.linalg.norm(numerical_grad - analytical_grad)
-    denom = np.linalg.norm(numerical_grad) + np.linalg.norm(analytical_grad) + 1e-12
+    denom = np.linalg.norm(numerical_grad) + np.linalg.norm(analytical_grad)
     relative_error = diff / denom
     
 
