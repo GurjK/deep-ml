@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:42:31.336Z",
+  "generated_at": "2026-12-17T00:07:27.315Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -63,6 +63,19 @@
       "path": "math/0454-bayesian-linear-regression-posterior-and-posterior-predictive",
       "first_solved_at": "2026-12-13T21:42:31.820Z",
       "last_pushed_at": "2026-12-13T21:42:31.820Z"
+    },
+    "intuition:fair-share": {
+      "kind": "intuition",
+      "id": "fair-share",
+      "title": "Fair share",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/fair-share",
+      "path": "intuition/fair-share-fair-share",
+      "first_solved_at": "2026-12-17T00:07:26.769Z",
+      "last_pushed_at": "2026-12-17T00:07:26.769Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
