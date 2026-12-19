@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:20:26.759Z",
+  "generated_at": "2026-12-19T03:23:51.063Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -295,6 +295,17 @@
       "last_pushed_at": "2026-12-19T03:20:29.375Z",
       "language": "python",
       "lines": 9
+    },
+    "math:104": {
+      "kind": "math",
+      "id": "104",
+      "title": "Training Error, Test Error and the Bayes Rate",
+      "difficulty": "medium",
+      "category": "Machine Learning Fundamentals",
+      "url": "https://www.deep-ml.com/math-problems/104",
+      "path": "math/0104-training-error-test-error-and-the-bayes-rate",
+      "first_solved_at": "2026-12-19T03:23:54.098Z",
+      "last_pushed_at": "2026-12-19T03:23:54.098Z"
     }
   }
 }

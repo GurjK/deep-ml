@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**23** solved · 7 problems · 1 labs · 2 math · 13 intuition
+**24** solved · 7 problems · 1 labs · 3 math · 13 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-18 | [solution](math/0030-ml-workflow-basics) |
 | [Bayesian Linear Regression: Posterior and Posterior Predictive](https://www.deep-ml.com/math-problems/454) | medium | 2026-12-13 | [solution](math/0454-bayesian-linear-regression-posterior-and-posterior-predictive) |
+| [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-12-19 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 
 ## Intuition
 
