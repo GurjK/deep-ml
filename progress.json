@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:57:04.100Z",
+  "generated_at": "2026-12-22T17:52:18.916Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -415,6 +415,19 @@
       "last_pushed_at": "2026-12-22T16:57:03.499Z",
       "language": "python",
       "lines": 71
+    },
+    "problem:139": {
+      "kind": "problem",
+      "id": "139",
+      "title": "Elastic Net Regression via Gradient Descent",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/139",
+      "path": "problems/0139-elastic-net-regression-via-gradient-descent",
+      "first_solved_at": "2026-12-22T17:52:18.297Z",
+      "last_pushed_at": "2026-12-22T17:52:18.297Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
