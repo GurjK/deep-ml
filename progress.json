@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:26:32.114Z",
+  "generated_at": "2026-12-22T16:57:04.100Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -402,6 +402,19 @@
       "last_pushed_at": "2026-12-22T16:26:31.286Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:50": {
+      "kind": "problem",
+      "id": "50",
+      "title": "Implement Lasso Regression using ISTA",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/50",
+      "path": "problems/0050-implement-lasso-regression-using-ista",
+      "first_solved_at": "2026-12-22T16:57:03.499Z",
+      "last_pushed_at": "2026-12-22T16:57:03.499Z",
+      "language": "python",
+      "lines": 71
     }
   }
 }
