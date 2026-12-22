@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:39:42.219Z",
+  "generated_at": "2026-12-22T15:36:47.219Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -332,6 +332,19 @@
       "last_pushed_at": "2026-12-19T03:39:45.298Z",
       "language": "python",
       "lines": 15
+    },
+    "intuition:shrink-toward-zero": {
+      "kind": "intuition",
+      "id": "shrink-toward-zero",
+      "title": "Shrink toward zero",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/shrink-toward-zero",
+      "path": "intuition/shrink-toward-zero-shrink-toward-zero",
+      "first_solved_at": "2026-12-22T15:36:46.586Z",
+      "last_pushed_at": "2026-12-22T15:36:46.586Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
