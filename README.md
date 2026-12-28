@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 14 problems · 1 labs · 7 math · 14 intuition
+**37** solved · 14 problems · 1 labs · 8 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -42,6 +42,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bayesian Linear Regression: Posterior and Posterior Predictive](https://www.deep-ml.com/math-problems/454) | medium | 2026-12-13 | [solution](math/0454-bayesian-linear-regression-posterior-and-posterior-predictive) |
 | [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2026-12-22 | [solution](math/0039-bias-variance-decomposition) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-22 | [solution](math/0031-regularization-and-generalization) |
+| [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-12-28 | [solution](math/0032-softmax-and-cross-entropy) |
 | [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-12-19 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 | [Ridge vs Lasso: Constraint Geometry and Soft-Thresholding](https://www.deep-ml.com/math-problems/94) | hard | 2026-12-22 | [solution](math/0094-ridge-vs-lasso-constraint-geometry-and-soft-thresholding) |
 
