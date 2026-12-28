@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**45** solved · 20 problems · 2 labs · 9 math · 14 intuition
+**46** solved · 21 problems · 2 labs · 9 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Calculate Root Mean Square Error (RMSE)](https://www.deep-ml.com/problems/71) | easy | 2026-12-19 | [solution](problems/0071-calculate-root-mean-square-error-rmse) |
+| [Compiling Functions with jax.jit](https://www.deep-ml.com/problems/1327) | easy | 2026-12-28 | [solution](problems/1327-compiling-functions-with-jax-jit) |
 | [Detect Overfitting or Underfitting](https://www.deep-ml.com/problems/86) | easy | 2026-12-19 | [solution](problems/0086-detect-overfitting-or-underfitting) |
 | [Feature Scaling Implementation](https://www.deep-ml.com/problems/16) | easy | 2026-12-18 | [solution](problems/0016-feature-scaling-implementation) |
 | [Immutable Arrays: Functional Updates with .at](https://www.deep-ml.com/problems/1324) | easy | 2026-12-28 | [solution](problems/1324-immutable-arrays-functional-updates-with-at) |

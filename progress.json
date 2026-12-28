@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:50:17.671Z",
+  "generated_at": "2026-12-28T19:34:15.203Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -567,6 +567,19 @@
       "last_pushed_at": "2026-12-28T18:50:16.773Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1327": {
+      "kind": "problem",
+      "id": "1327",
+      "title": "Compiling Functions with jax.jit",
+      "difficulty": "easy",
+      "category": "Jax",
+      "url": "https://www.deep-ml.com/problems/1327",
+      "path": "problems/1327-compiling-functions-with-jax-jit",
+      "first_solved_at": "2026-12-28T19:34:14.509Z",
+      "last_pushed_at": "2026-12-28T19:34:14.509Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
