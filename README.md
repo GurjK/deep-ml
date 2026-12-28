@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**44** solved · 19 problems · 2 labs · 9 math · 14 intuition
+**45** solved · 20 problems · 2 labs · 9 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Random Train/Validation/Test Split with Shuffling](https://www.deep-ml.com/problems/1058) | easy | 2026-12-18 | [solution](problems/1058-random-train-validation-test-split-with-shuffling) |
 | [ReLU with JAX Arrays](https://www.deep-ml.com/problems/1323) | easy | 2026-12-28 | [solution](problems/1323-relu-with-jax-arrays) |
 | [Sigmoid Activation Function Understanding](https://www.deep-ml.com/problems/22) | easy | 2026-12-28 | [solution](problems/0022-sigmoid-activation-function-understanding) |
+| [Your First Gradient with jax.grad](https://www.deep-ml.com/problems/1325) | easy | 2026-12-28 | [solution](problems/1325-your-first-gradient-with-jax-grad) |
 | [Bias-Variance Decomposition from Bootstrap](https://www.deep-ml.com/problems/804) | medium | 2026-12-23 | [solution](problems/0804-bias-variance-decomposition-from-bootstrap) |
 | [Elastic Net Regression via Gradient Descent](https://www.deep-ml.com/problems/139) | medium | 2026-12-22 | [solution](problems/0139-elastic-net-regression-via-gradient-descent) |
 | [Handle Missing Data with Imputation](https://www.deep-ml.com/problems/354) | medium | 2026-12-18 | [solution](problems/0354-handle-missing-data-with-imputation) |

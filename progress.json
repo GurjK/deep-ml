@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:25:39.793Z",
+  "generated_at": "2026-12-28T18:50:17.671Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -552,6 +552,19 @@
       "path": "problems/1324-immutable-arrays-functional-updates-with-at",
       "first_solved_at": "2026-12-28T18:25:39.033Z",
       "last_pushed_at": "2026-12-28T18:25:39.033Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:1325": {
+      "kind": "problem",
+      "id": "1325",
+      "title": "Your First Gradient with jax.grad",
+      "difficulty": "easy",
+      "category": "Jax",
+      "url": "https://www.deep-ml.com/problems/1325",
+      "path": "problems/1325-your-first-gradient-with-jax-grad",
+      "first_solved_at": "2026-12-28T18:50:16.773Z",
+      "last_pushed_at": "2026-12-28T18:50:16.773Z",
       "language": "python",
       "lines": 9
     }
