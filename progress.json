@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:28:27.516Z",
+  "generated_at": "2027-01-01T21:43:26.057Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -602,6 +602,17 @@
       "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
       "first_solved_at": "2027-01-01T20:28:26.905Z",
       "last_pushed_at": "2027-01-01T20:28:26.905Z"
+    },
+    "math:156": {
+      "kind": "math",
+      "id": "156",
+      "title": "Least Squares as Maximum Likelihood under Gaussian Noise",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/156",
+      "path": "math/0156-least-squares-as-maximum-likelihood-under-gaussian-noise",
+      "first_solved_at": "2027-01-01T21:43:25.581Z",
+      "last_pushed_at": "2027-01-01T21:43:25.581Z"
     }
   }
 }
