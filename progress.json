@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:34:15.203Z",
+  "generated_at": "2027-01-01T20:21:11.040Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -580,6 +580,17 @@
       "last_pushed_at": "2026-12-28T19:34:14.509Z",
       "language": "python",
       "lines": 8
+    },
+    "math:22": {
+      "kind": "math",
+      "id": "22",
+      "title": "Common Distributions II: Normal, Poisson, Exponential",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/22",
+      "path": "math/0022-common-distributions-ii-normal-poisson-exponential",
+      "first_solved_at": "2027-01-01T20:21:10.493Z",
+      "last_pushed_at": "2027-01-01T20:21:10.493Z"
     }
   }
 }
