@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**50** solved · 21 problems · 2 labs · 13 math · 14 intuition
+**51** solved · 22 problems · 2 labs · 13 math · 14 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Handle Missing Data with Imputation](https://www.deep-ml.com/problems/354) | medium | 2026-12-18 | [solution](problems/0354-handle-missing-data-with-imputation) |
 | [Implement Gradient Descent Variants with MSE Loss](https://www.deep-ml.com/problems/47) | medium | 2026-12-13 | [solution](problems/0047-implement-gradient-descent-variants-with-mse-loss) |
 | [Implement Lasso Regression using ISTA](https://www.deep-ml.com/problems/50) | medium | 2026-12-22 | [solution](problems/0050-implement-lasso-regression-using-ista) |
+| [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2027-01-01 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Numerical Gradient Checking](https://www.deep-ml.com/problems/313) | medium | 2026-12-13 | [solution](problems/0313-numerical-gradient-checking) |
 | [StandardScaler Fit and Transform](https://www.deep-ml.com/problems/842) | medium | 2026-12-18 | [solution](problems/0842-standardscaler-fit-and-transform) |
 

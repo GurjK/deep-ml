@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:49:54.694Z",
+  "generated_at": "2027-01-01T22:01:49.061Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -624,6 +624,19 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2027-01-01T21:49:54.076Z",
       "last_pushed_at": "2027-01-01T21:49:54.076Z"
+    },
+    "problem:80": {
+      "kind": "problem",
+      "id": "80",
+      "title": "Normal Distribution PDF Calculator",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/80",
+      "path": "problems/0080-normal-distribution-pdf-calculator",
+      "first_solved_at": "2027-01-01T22:01:48.381Z",
+      "last_pushed_at": "2027-01-01T22:01:48.381Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
