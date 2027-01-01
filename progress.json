@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:01:49.061Z",
+  "generated_at": "2027-01-01T22:22:17.149Z",
   "items": {
     "intuition:walk-downhill": {
       "kind": "intuition",
@@ -637,6 +637,19 @@
       "last_pushed_at": "2027-01-01T22:01:48.381Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:182": {
+      "kind": "problem",
+      "id": "182",
+      "title": "Central Limit Theorem Simulation",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/182",
+      "path": "problems/0182-central-limit-theorem-simulation",
+      "first_solved_at": "2027-01-01T22:22:16.416Z",
+      "last_pushed_at": "2027-01-01T22:22:16.416Z",
+      "language": "python",
+      "lines": 35
     }
   }
 }
